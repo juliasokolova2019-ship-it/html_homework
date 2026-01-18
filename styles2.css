@@ -1,0 +1,43 @@
+body {
+    font-size: 24px;
+}
+bold {
+    font-weight: bold;
+}
+italic {
+    font-style: italic;
+}
+red {
+    color: red;
+}
+.darkmagenta {
+    color: darkmagenta;
+}
+
+.yellow {
+    color: yellow;
+}
+.green {
+    color: green;
+}
+.xxsmall {
+    font-size: 10px;
+}
+.xsmall {
+    font-size: 20px;
+}
+.medium {
+    font-size: 40px;
+}
+.xlarge {
+    font-size: 60px;
+}
+.large {
+    font-size: 50px;
+}
+.small {
+    font-size: 30px;
+}
+.xxlarge {
+    font-size: 70px;
+}
